@@ -1,0 +1,47 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "title": "Salário",
+      "value": 5200,
+      "date": "2026-05-02",
+      "category": "Salário",
+      "type": "income",
+      "description": "Recebimento mensal"
+    },
+    {
+      "id": "2",
+      "title": "Aluguel",
+      "value": 1600,
+      "date": "2026-05-05",
+      "category": "Moradia",
+      "type": "expense",
+      "description": "Pagamento do apartamento"
+    },
+    {
+      "id": "3",
+      "title": "Supermercado",
+      "value": 420,
+      "date": "2026-05-10",
+      "category": "Alimentação",
+      "type": "expense",
+      "description": "Compras semanais"
+    }
+  ],
+  "goals": [
+    {
+      "id": "1",
+      "title": "Férias",
+      "target": 3000,
+      "deadline": "2026-12-31",
+      "relatedCategory": "Salário"
+    },
+    {
+      "id": "2",
+      "title": "Reserva de emergência",
+      "target": 5000,
+      "deadline": "2026-11-30",
+      "relatedCategory": "Salário"
+    }
+  ]
+}
